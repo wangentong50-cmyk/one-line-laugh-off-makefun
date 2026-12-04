@@ -2,6 +2,8 @@
 // The laugh comes from the reversal: going on holiday should kill
 // the plants, but neglect turns out to be exactly what they wanted —
 // tough love with a passport, and they thrive out of spite.
+// Revised: 134 chars, inside the 200-char gate; the passport line
+// carries the laugh, and spite does the rest of the work.
 // Writes one original funny line to /output/entry.txt.
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
